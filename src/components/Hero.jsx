@@ -32,7 +32,12 @@ const Hero = () => {
 
         <div className="hero-content">
           <div className="hero-text fade-in" style={{ animationDelay: '0.2s' }}>
-            <h1>Vítima de Fraude em Investimentos, Bloqueio de Saques ou Golpes Acima de R$ 15 mil?</h1>
+            <h1>
+              Vítima de Fraude em<br />
+              Investimentos, Bloqueio<br />
+              de Saques ou Golpes<br />
+              Acima de R$ 15.000,00?
+            </h1>
             <p className="sub-headline">Você pode ter direitos que ainda não conhece, além da chance de recuperar seu prejuízo parcial ou totalmente.</p>
 
 
