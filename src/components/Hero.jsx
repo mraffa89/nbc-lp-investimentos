@@ -36,7 +36,7 @@ const Hero = () => {
               Vítima de Fraude em<br />
               Investimentos, Bloqueio<br />
               de Saques ou Golpes<br />
-              Acima de R$ 15.000,00?
+              Acima de R$ 15.000?
             </h1>
             <p className="sub-headline">Você pode ter direitos que ainda não conhece, além da chance de recuperar seu prejuízo parcial ou totalmente.</p>
 
@@ -52,7 +52,7 @@ const Hero = () => {
           </div>
         </div>
       </div>
-      
+
 
     </section>
   );
