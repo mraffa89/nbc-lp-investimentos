@@ -7,7 +7,6 @@ import Expertise from './components/Expertise';
 import FAQ from './components/FAQ';
 import Footer from './components/Footer';
 import FloatingWhatsApp from './components/FloatingWhatsApp';
-import SocialProofPopup from './components/SocialProofPopup';
 import './App.css';
 
 function App() {
@@ -65,7 +64,6 @@ function App() {
       <FAQ />
       <Footer />
       <FloatingWhatsApp />
-      <SocialProofPopup />
     </>
   );
 }
